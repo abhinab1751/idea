@@ -1,0 +1,551 @@
+2026-05-31 22:19:45 | INFO | garuda.main | ============================================================
+2026-05-31 22:19:45 | INFO | garuda.main | GARUDA Member 3 — Stream Engine Starting
+2026-05-31 22:19:45 | INFO | garuda.main | ============================================================
+2026-05-31 22:19:45 | INFO | garuda.main | Environment loaded: app=GARUDA-Member3-StreamEngine env=development debug=False
+2026-05-31 22:19:45 | INFO | garuda.main | Logging layer initialized
+2026-05-31 22:19:45 | INFO | garuda.main | Kafka connectivity verified: bootstrap_servers=localhost:9092
+2026-05-31 22:19:45 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:19:45 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:19:46 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:19:46 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.539s
+2026-05-31 22:19:46 | INFO | garuda.main | Startup health check: overall=degraded
+2026-05-31 22:19:46 | INFO | garuda.main | Starting GARUDA Member 3 Stream Engine services
+2026-05-31 22:19:46 | INFO | garuda.monitoring.metrics | Monitoring metrics layer initialized
+2026-05-31 22:19:46 | INFO | garuda.main | Monitoring layer initialized
+2026-05-31 22:19:46 | INFO | garuda.monitoring.service_monitor | Service monitor loop started
+2026-05-31 22:19:46 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:19:46 | INFO | garuda.monitoring.service_monitor | Service monitor started
+2026-05-31 22:19:46 | INFO | garuda.main | Service monitor started
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_news_ingestion every 300s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_cve_ingestion every 600s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_cisa_ingestion every 900s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_rss_ingestion every 300s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_otx_ingestion every 600s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_abuseipdb_ingestion every 600s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_phishing_ingestion every 300s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Registered job: job_health_check every 60s
+2026-05-31 22:19:46 | INFO | garuda.scheduler.scheduler_service | Scheduler started successfully
+2026-05-31 22:19:46 | INFO | garuda.main | Scheduler started with all polling jobs
+2026-05-31 22:19:46 | INFO | garuda.main | Raw event consumer worker started
+2026-05-31 22:19:46 | INFO | garuda.main | GARUDA Member 3 Stream Engine is running
+2026-05-31 22:19:46 | INFO | garuda.main | Kafka bootstrap servers: localhost:9092
+2026-05-31 22:19:46 | INFO | garuda.main | Scheduler running: True
+2026-05-31 22:19:46 | INFO | garuda.main | Press Ctrl+C to stop
+2026-05-31 22:19:50 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:19:52 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:19:52 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=5.71s
+2026-05-31 22:19:52 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:20:53 | INFO | garuda.main | ============================================================
+2026-05-31 22:20:53 | INFO | garuda.main | GARUDA Member 3 — Stream Engine Starting
+2026-05-31 22:20:53 | INFO | garuda.main | ============================================================
+2026-05-31 22:20:53 | INFO | garuda.main | Environment loaded: app=GARUDA-Member3-StreamEngine env=development debug=False
+2026-05-31 22:20:53 | INFO | garuda.main | Logging layer initialized
+2026-05-31 22:20:53 | INFO | garuda.main | Kafka connectivity verified: bootstrap_servers=localhost:9092
+2026-05-31 22:20:53 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:20:55 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:20:58 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:20:58 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=4.736s
+2026-05-31 22:20:58 | INFO | garuda.main | Startup health check: overall=degraded
+2026-05-31 22:20:58 | INFO | garuda.main | Starting GARUDA Member 3 Stream Engine services
+2026-05-31 22:20:58 | INFO | garuda.monitoring.metrics | Monitoring metrics layer initialized
+2026-05-31 22:20:58 | INFO | garuda.main | Monitoring layer initialized
+2026-05-31 22:20:58 | INFO | garuda.monitoring.service_monitor | Service monitor loop started
+2026-05-31 22:20:58 | INFO | garuda.monitoring.service_monitor | Service monitor started
+2026-05-31 22:20:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:20:58 | INFO | garuda.main | Service monitor started
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_news_ingestion every 300s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_cve_ingestion every 600s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_cisa_ingestion every 900s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_rss_ingestion every 300s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_otx_ingestion every 600s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_abuseipdb_ingestion every 600s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_phishing_ingestion every 300s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Registered job: job_health_check every 60s
+2026-05-31 22:20:58 | INFO | garuda.scheduler.scheduler_service | Scheduler started successfully
+2026-05-31 22:20:58 | INFO | garuda.main | Scheduler started with all polling jobs
+2026-05-31 22:20:58 | INFO | garuda.main | Raw event consumer worker started
+2026-05-31 22:20:58 | INFO | garuda.main | GARUDA Member 3 Stream Engine is running
+2026-05-31 22:20:58 | INFO | garuda.main | Kafka bootstrap servers: localhost:9092
+2026-05-31 22:20:58 | INFO | garuda.main | Scheduler running: True
+2026-05-31 22:20:58 | INFO | garuda.main | Press Ctrl+C to stop
+2026-05-31 22:20:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:20:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:20:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.589s
+2026-05-31 22:20:59 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:21:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:21:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:21:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:21:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:21:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.557s
+2026-05-31 22:21:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:21:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:21:59 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:22:00 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:22:01 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:22:01 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.483s
+2026-05-31 22:22:01 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:22:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:22:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:22:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:22:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:22:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.958s
+2026-05-31 22:22:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:22:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:23:01 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:23:01 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:23:02 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:23:02 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.903s
+2026-05-31 22:23:02 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:23:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:23:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:23:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:24:00 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:24:00 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.908s
+2026-05-31 22:24:00 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:24:00 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:24:02 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:24:02 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:24:03 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:24:03 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.432s
+2026-05-31 22:24:03 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:24:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:24:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:25:03 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:25:15 | ERROR | garuda.monitoring.health_check | NewsAPI health check failed: HTTPSConnectionPool(host='newsapi.org', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:25:15 | ERROR | garuda.monitoring.health_check | NewsAPI health check failed: HTTPSConnectionPool(host='newsapi.org', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:25:21 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:25:21 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=22.8s
+2026-05-31 22:25:21 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:25:21 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:25:21 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:25:21 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=17.434s
+2026-05-31 22:25:21 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:25:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:25:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:25:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:25:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:25:58 | INFO | garuda.scheduler.polling_manager | Polling: Phishing feed ingestion started
+2026-05-31 22:25:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:25:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:25:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:25:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:25:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:25:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.922s
+2026-05-31 22:25:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:25:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:26:21 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:26:21 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:26:27 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:26:27 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=6.208s
+2026-05-31 22:26:27 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:26:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:26:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:26:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:27:02 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:27:02 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=4.107s
+2026-05-31 22:27:02 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:27:02 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:27:27 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:27:27 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:27:28 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:27:28 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.87s
+2026-05-31 22:27:28 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:27:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:27:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:27:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:27:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:27:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.856s
+2026-05-31 22:27:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:27:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:28:28 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:28:28 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:28:29 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:28:29 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.866s
+2026-05-31 22:28:29 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:28:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:28:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:29:01 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:29:02 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:29:02 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=4.348s
+2026-05-31 22:29:02 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:29:02 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:29:29 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:29:29 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:29:31 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:29:31 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.548s
+2026-05-31 22:29:31 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:29:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:29:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:29:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:29:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:29:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.88s
+2026-05-31 22:29:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:29:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:30:31 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:30:32 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:30:32 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:30:32 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.891s
+2026-05-31 22:30:32 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:30:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:30:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:30:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: CVE ingestion started
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion started
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion started
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:30:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion completed
+2026-05-31 22:30:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_otx_ingestion
+2026-05-31 22:30:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:30:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion completed
+2026-05-31 22:30:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_abuseipdb_ingestion
+2026-05-31 22:30:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:30:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.931s
+2026-05-31 22:30:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:30:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:31:32 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:31:33 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:31:35 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:31:35 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.839s
+2026-05-31 22:31:35 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:31:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:31:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:31:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:32:00 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:32:00 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.972s
+2026-05-31 22:32:00 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:32:00 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:32:35 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:32:35 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:32:36 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:32:36 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.226s
+2026-05-31 22:32:36 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:32:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:32:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:32:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:32:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:32:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.975s
+2026-05-31 22:32:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:32:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:33:36 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:33:37 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:33:39 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:33:39 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.597s
+2026-05-31 22:33:39 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:33:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:33:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:33:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:33:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:33:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.298s
+2026-05-31 22:33:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:33:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:34:39 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:34:40 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:34:43 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:34:43 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=4.327s
+2026-05-31 22:34:43 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:34:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:34:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:34:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:34:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:34:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.97s
+2026-05-31 22:34:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:34:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:35:43 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:35:44 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:35:45 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:35:45 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.993s
+2026-05-31 22:35:45 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:35:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:35:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:35:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:35:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:35:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:35:58 | INFO | garuda.scheduler.polling_manager | Polling: CISA ingestion started
+2026-05-31 22:35:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:35:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:35:59 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:36:00 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:36:00 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.15s
+2026-05-31 22:36:00 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:36:00 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:36:45 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:36:47 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:36:49 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:36:49 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=3.796s
+2026-05-31 22:36:49 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:36:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:36:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:36:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:36:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:36:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.407s
+2026-05-31 22:36:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:36:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:37:49 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:37:50 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:37:52 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:37:52 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.76s
+2026-05-31 22:37:52 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:37:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:37:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:38:01 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:38:02 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:38:02 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=4.253s
+2026-05-31 22:38:02 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:38:02 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:38:52 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:38:52 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:38:52 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:38:52 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.888s
+2026-05-31 22:38:52 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:38:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:38:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:38:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:38:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:38:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.851s
+2026-05-31 22:38:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:38:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:39:53 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:39:53 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:39:53 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:39:53 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.955s
+2026-05-31 22:39:53 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:39:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:39:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:39:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:39:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:39:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.359s
+2026-05-31 22:39:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:39:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:40:53 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:40:54 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion started
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion started
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:40:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:40:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:40:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:40:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:40:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:40:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion completed
+2026-05-31 22:40:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_abuseipdb_ingestion
+2026-05-31 22:40:59 | INFO | garuda.scheduler.polling_manager | Polling: CVE ingestion completed
+2026-05-31 22:40:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_cve_ingestion
+2026-05-31 22:41:04 | ERROR | garuda.monitoring.health_check | OTX health check failed: HTTPSConnectionPool(host='otx.alienvault.com', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:41:04 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=10.629s
+2026-05-31 22:41:04 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:41:09 | ERROR | garuda.monitoring.health_check | OTX health check failed: HTTPSConnectionPool(host='otx.alienvault.com', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:41:09 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=10.739s
+2026-05-31 22:41:09 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:41:09 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:41:18 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion completed
+2026-05-31 22:41:18 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_otx_ingestion
+2026-05-31 22:41:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:41:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:42:04 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:42:05 | ERROR | garuda.monitoring.health_check | NewsAPI health check failed: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+2026-05-31 22:42:06 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:42:07 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:42:07 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=8.902s
+2026-05-31 22:42:07 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:42:07 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:42:16 | ERROR | garuda.monitoring.health_check | OTX health check failed: HTTPSConnectionPool(host='otx.alienvault.com', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:42:16 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=12.385s
+2026-05-31 22:42:16 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:42:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:42:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:42:59 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:43:01 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:43:01 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.84s
+2026-05-31 22:43:01 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:43:01 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:43:16 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:43:17 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:43:19 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:43:19 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.117s
+2026-05-31 22:43:19 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:43:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:43:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:43:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:43:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:43:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.952s
+2026-05-31 22:43:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:43:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:44:19 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:44:19 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:44:19 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:44:19 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.891s
+2026-05-31 22:44:19 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:44:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:44:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:44:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:44:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:44:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.422s
+2026-05-31 22:44:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:44:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:45:19 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:45:20 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:45:21 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:45:21 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.528s
+2026-05-31 22:45:21 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:45:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:45:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:45:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:45:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:45:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:46:02 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:46:02 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:46:02 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:46:03 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:46:03 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=5.544s
+2026-05-31 22:46:03 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:46:03 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:46:21 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:46:21 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:46:22 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:46:22 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.887s
+2026-05-31 22:46:22 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:46:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:46:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:46:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:46:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:46:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.992s
+2026-05-31 22:46:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:46:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:47:22 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:47:38 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:47:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:47:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:47:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:47:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:47:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.247s
+2026-05-31 22:47:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:47:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:48:04 | ERROR | garuda.monitoring.health_check | CISA health check failed: HTTPSConnectionPool(host='www.cisa.gov', port=443): Read timed out. (read timeout=10)
+2026-05-31 22:48:04 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:48:04 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=42.188s
+2026-05-31 22:48:04 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:48:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:48:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:48:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:49:01 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:49:01 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=3.239s
+2026-05-31 22:49:01 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:49:01 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:49:04 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:49:05 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:49:06 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:49:06 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.977s
+2026-05-31 22:49:06 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:49:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:49:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:49:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:49:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:49:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.863s
+2026-05-31 22:49:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:49:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:50:06 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:50:07 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:50:07 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:50:07 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.871s
+2026-05-31 22:50:07 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: CVE ingestion started
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion started
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion started
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:50:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:50:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:50:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: OTX ingestion completed
+2026-05-31 22:50:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_otx_ingestion
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:50:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:50:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:50:58 | INFO | garuda.scheduler.polling_manager | Polling: AbuseIPDB ingestion completed
+2026-05-31 22:50:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_abuseipdb_ingestion
+2026-05-31 22:50:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:50:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.306s
+2026-05-31 22:50:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:50:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:51:07 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:51:07 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:51:08 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:51:08 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.854s
+2026-05-31 22:51:08 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:51:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:51:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:51:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:51:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:51:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.026s
+2026-05-31 22:51:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:51:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:52:08 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:52:12 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:52:13 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:52:13 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=5.28s
+2026-05-31 22:52:13 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:52:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:52:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:52:59 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:53:00 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:53:00 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=2.471s
+2026-05-31 22:53:00 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:53:00 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:53:13 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:53:14 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:53:15 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:53:15 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.728s
+2026-05-31 22:53:15 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:53:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:53:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:53:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:53:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:53:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.13s
+2026-05-31 22:53:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:53:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:54:15 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:54:20 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:54:25 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:54:25 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=10.324s
+2026-05-31 22:54:25 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:54:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:54:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:54:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:54:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:54:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.683s
+2026-05-31 22:54:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:54:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:55:25 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:55:26 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:55:26 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:55:26 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.88s
+2026-05-31 22:55:26 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:55:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion started
+2026-05-31 22:55:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:55:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:55:58 | ERROR | garuda.scheduler.polling_manager | Polling: RSS producer import failed: No module named 'feedparser'
+2026-05-31 22:55:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_rss_ingestion
+2026-05-31 22:55:58 | INFO | garuda.scheduler.polling_manager | Polling: NewsAPI ingestion completed
+2026-05-31 22:55:58 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_news_ingestion
+2026-05-31 22:55:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:56:01 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:56:01 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=3.188s
+2026-05-31 22:56:01 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:56:01 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check
+2026-05-31 22:56:26 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:56:26 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:56:27 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:56:27 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=0.836s
+2026-05-31 22:56:27 | INFO | garuda.monitoring.service_monitor | Service monitor report | overall=degraded | total_ingested=0 | total_errors=0 | total_kafka_publishes=0 | total_kafka_failures=0 | total_dead_letters=0
+2026-05-31 22:56:58 | INFO | garuda.scheduler.polling_manager | Polling: Health check started
+2026-05-31 22:56:58 | INFO | garuda.monitoring.health_check | Running full system health check
+2026-05-31 22:56:58 | WARNING | garuda.monitoring.health_check | NewsAPI health check degraded: 401
+2026-05-31 22:56:59 | WARNING | garuda.monitoring.health_check | OTX health check degraded: 403
+2026-05-31 22:56:59 | INFO | garuda.monitoring.health_check | Health check completed: overall=degraded duration=1.268s
+2026-05-31 22:56:59 | INFO | garuda.scheduler.polling_manager | Polling: Health check completed: overall=degraded
+2026-05-31 22:56:59 | INFO | garuda.scheduler.scheduler_service | Scheduler job executed successfully: job_id=job_health_check

@@ -22,6 +22,15 @@ async def getSimulationResults():
     except Exception as e:
         raise HTTPException(status_code=503, detail=f"Propagation engine unavailable: {str(e)}")
 
+@router.get("/graph-data")
+async def getGraphData():
+    try:
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            response = await client.get(f"{PROPAGATION_ENGINE_URL}/graph-data")
+            return response.json()
+    except Exception as e:
+        raise HTTPException(status_code=503, detail=f"Propagation engine unavailable: {str(e)}")
+
 @router.post("/simulate-attack")
 async def simulateAttack(payload: dict):
     try:
@@ -37,6 +46,7 @@ async def simulateAttack(payload: dict):
 
     simulation_payload = {
         "attack_origin": validated.attack_origin,
+        "severity": validated.severity,
         "simulation_depth": validated.simulation_depth,
         "monte_carlo_iterations": validated.monte_carlo_iterations,
         "apply_mitigations": validated.apply_mitigations,
@@ -45,7 +55,9 @@ async def simulateAttack(payload: dict):
 
     try:
         async with httpx.AsyncClient(timeout=30.0) as client:
-            response = await client.post(f"{PROPAGATION_ENGINE_URL}/run-simulation", json=simulation_payload)
+            response = await client.post(f"{PROPAGATION_ENGINE_URL}/simulate-attack", json=simulation_payload)
+            if response.status_code != 200:
+                raise HTTPException(status_code=response.status_code, detail=response.text)
             return response.json()
     except Exception as e:
         raise HTTPException(status_code=503, detail=f"Propagation engine unavailable: {str(e)}")

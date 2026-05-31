@@ -26,8 +26,8 @@ class KafkaConfig:
 
 def load_kafka_config() -> KafkaConfig:
     return KafkaConfig(
-        bootstrap_servers=os.environ["KAFKA_BOOTSTRAP_SERVERS"],
-        security_protocol=os.getenv("KAFKA_SECURITY_PROTOCOL", "SASL_SSL"),
+        bootstrap_servers=settings.KAFKA_BOOTSTRAP_SERVERS,
+        security_protocol=os.getenv("KAFKA_SECURITY_PROTOCOL", "PLAINTEXT"),
         sasl_mechanism=os.getenv("KAFKA_SASL_MECHANISM", "PLAIN"),
         sasl_username=os.getenv("KAFKA_SASL_USERNAME"),
         sasl_password=os.getenv("KAFKA_SASL_PASSWORD"),
