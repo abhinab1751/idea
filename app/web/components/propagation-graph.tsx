@@ -246,10 +246,35 @@ export function PropagationGraph() {
         body: JSON.stringify({ attack_origin: selectedNode, severity, run_monte_carlo: false }),
       });
       const data = await res.json();
-      const raw: Record<string,number> = data.propagation_result?.propagated_scores ?? {};
+      
+      if (!res.ok) {
+        throw new Error(data.detail || "Simulation failed");
+      }
+      
+      const raw: Record<string,number> = {};
+      data.graph_data?.nodes?.forEach((n: any) => {
+        if (n.infected || n.risk_score > 0) {
+          raw[n.id] = n.risk_score || 0.1;
+        }
+      });
       raw[selectedNode] = 1.0;
       const entries = Object.entries(raw).sort((a,b) => b[1]-a[1]);
-      setSimResult(data.simulation_output);
+      
+      const mitigations = data.post_mitigation_resilience?.mitigations_applied || [];
+      const initBlast = data.graph_data?.infected_count || Object.keys(raw).length;
+      const mitigatedCount = data.graph_data?.mitigated_count || 0;
+      
+      setSimResult({
+        attack_origin: selectedNode,
+        attack_path: data.graph_data?.attack_path || [selectedNode],
+        initial_blast_radius: initBlast,
+        severity_before: severity,
+        mitigations: mitigations,
+        reduced_blast_radius: Math.max(0, initBlast - mitigatedCount),
+        severity_after: data.resilience_rating === "STRONG" ? "LOW" : data.resilience_rating === "MODERATE" ? "MEDIUM" : "HIGH",
+        risk_reduction_percentage: (data.post_mitigation_resilience?.resilience_improvement || 0) * 100,
+      });
+
       let i = 0;
       const iv = setInterval(() => {
         if (i >= entries.length) { clearInterval(iv); return; }

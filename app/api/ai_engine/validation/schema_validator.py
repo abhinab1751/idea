@@ -44,6 +44,7 @@ class VendorEventSchema(BaseModel):
 
 class SimulationRequestSchema(BaseModel):
     attack_origin: str = Field(..., min_length=1)
+    severity: str = Field(default="HIGH")
     simulation_depth: Optional[int] = Field(default=4, ge=1, le=8)
     monte_carlo_iterations: Optional[int] = Field(default=1000, ge=100, le=10000)
     apply_mitigations: Optional[bool] = Field(default=True)
