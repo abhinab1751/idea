@@ -1,0 +1,245 @@
+{
+  "$defs": {
+    "AgentContext": {
+      "properties": {
+        "summary": {
+          "default": "",
+          "title": "Summary",
+          "type": "string"
+        },
+        "recommended_action": {
+          "default": "",
+          "title": "Recommended Action",
+          "type": "string"
+        },
+        "priority": {
+          "default": "",
+          "title": "Priority",
+          "type": "string"
+        }
+      },
+      "title": "AgentContext",
+      "type": "object"
+    },
+    "ComplianceContext": {
+      "properties": {
+        "frameworks": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Frameworks",
+          "type": "array"
+        },
+        "compliance_risk": {
+          "default": false,
+          "title": "Compliance Risk",
+          "type": "boolean"
+        },
+        "compliance_score": {
+          "default": 0.0,
+          "maximum": 10.0,
+          "minimum": 0.0,
+          "title": "Compliance Score",
+          "type": "number"
+        }
+      },
+      "title": "ComplianceContext",
+      "type": "object"
+    },
+    "GraphContext": {
+      "properties": {
+        "affected_vendor": {
+          "default": "",
+          "title": "Affected Vendor",
+          "type": "string"
+        },
+        "dependency_targets": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Targets",
+          "type": "array"
+        },
+        "propagation_probability": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Propagation Probability",
+          "type": "number"
+        }
+      },
+      "title": "GraphContext",
+      "type": "object"
+    },
+    "IndicatorContext": {
+      "properties": {
+        "cves": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Cves",
+          "type": "array"
+        },
+        "ips": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Ips",
+          "type": "array"
+        },
+        "domains": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Domains",
+          "type": "array"
+        },
+        "emails": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Emails",
+          "type": "array"
+        },
+        "hashes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Hashes",
+          "type": "array"
+        }
+      },
+      "title": "IndicatorContext",
+      "type": "object"
+    },
+    "SourceContext": {
+      "properties": {
+        "source_name": {
+          "default": "",
+          "title": "Source Name",
+          "type": "string"
+        },
+        "source_type": {
+          "default": "",
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source_url": {
+          "default": "",
+          "title": "Source Url",
+          "type": "string"
+        }
+      },
+      "title": "SourceContext",
+      "type": "object"
+    },
+    "ThreatContext": {
+      "properties": {
+        "event_type": {
+          "default": "",
+          "title": "Event Type",
+          "type": "string"
+        },
+        "threat_category": {
+          "default": "",
+          "title": "Threat Category",
+          "type": "string"
+        },
+        "severity": {
+          "default": "unknown",
+          "title": "Severity",
+          "type": "string"
+        },
+        "confidence_score": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence Score",
+          "type": "number"
+        },
+        "risk_score": {
+          "default": 0.0,
+          "maximum": 10.0,
+          "minimum": 0.0,
+          "title": "Risk Score",
+          "type": "number"
+        }
+      },
+      "title": "ThreatContext",
+      "type": "object"
+    },
+    "VendorContext": {
+      "properties": {
+        "vendor_id": {
+          "default": "",
+          "title": "Vendor Id",
+          "type": "string"
+        },
+        "vendor_name": {
+          "default": "",
+          "title": "Vendor Name",
+          "type": "string"
+        },
+        "vendor_category": {
+          "default": "",
+          "title": "Vendor Category",
+          "type": "string"
+        },
+        "vendor_tier": {
+          "default": "",
+          "title": "Vendor Tier",
+          "type": "string"
+        },
+        "vendor_criticality": {
+          "default": 0.0,
+          "maximum": 10.0,
+          "minimum": 0.0,
+          "title": "Vendor Criticality",
+          "type": "number"
+        }
+      },
+      "title": "VendorContext",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "event_id": {
+      "title": "Event Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceContext"
+    },
+    "vendor": {
+      "$ref": "#/$defs/VendorContext"
+    },
+    "threat": {
+      "$ref": "#/$defs/ThreatContext"
+    },
+    "indicators": {
+      "$ref": "#/$defs/IndicatorContext"
+    },
+    "compliance": {
+      "$ref": "#/$defs/ComplianceContext"
+    },
+    "graph_context": {
+      "$ref": "#/$defs/GraphContext"
+    },
+    "agent_context": {
+      "$ref": "#/$defs/AgentContext"
+    }
+  },
+  "title": "CanonicalVendorRiskEvent",
+  "type": "object"
+}

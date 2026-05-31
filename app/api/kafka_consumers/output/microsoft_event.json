@@ -1,0 +1,45 @@
+{
+  "event_id": "2bd9447c-aa74-4e65-af0e-a91365e0b603",
+  "timestamp": "2026-05-30T19:35:10.931648+00:00",
+  "source": {
+    "source_name": "",
+    "source_type": "",
+    "source_url": ""
+  },
+  "vendor": {
+    "vendor_id": "",
+    "vendor_name": "",
+    "vendor_category": "",
+    "vendor_tier": "",
+    "vendor_criticality": 0.0
+  },
+  "threat": {
+    "event_type": "",
+    "threat_category": "",
+    "severity": "unknown",
+    "confidence_score": 0.0,
+    "risk_score": 0.0
+  },
+  "indicators": {
+    "cves": [],
+    "ips": [],
+    "domains": [],
+    "emails": [],
+    "hashes": []
+  },
+  "compliance": {
+    "frameworks": [],
+    "compliance_risk": false,
+    "compliance_score": 0.0
+  },
+  "graph_context": {
+    "affected_vendor": "",
+    "dependency_targets": [],
+    "propagation_probability": 0.0
+  },
+  "agent_context": {
+    "summary": "",
+    "recommended_action": "",
+    "priority": ""
+  }
+}

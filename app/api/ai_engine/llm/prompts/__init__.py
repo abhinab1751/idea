@@ -1,0 +1,5 @@
+from llm.prompts.cyber_agent_prompt import CYBER_AGENT_PROMPT
+from llm.prompts.severity_agent_prompt import SEVERITY_AGENT_PROMPT
+from llm.prompts.recommendation_agent_prompt import RECOMMENDATION_AGENT_PROMPT
+from llm.prompts.explanation_agent_prompt import EXPLANATION_AGENT_PROMPT
+from llm.prompts.propagation_agent_prompt import PROPAGATION_AGENT_PROMPT
