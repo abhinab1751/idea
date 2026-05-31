@@ -1,4 +1,3 @@
-from fastapi import FastAPI  
 import asyncio
 import uuid
 from contextlib import asynccontextmanager
@@ -47,6 +46,7 @@ from app.api.graph.graph_queries import (
 )
 from app.api.kafka_consumers.propagation_consumer import startPropagationConsumerAsync
 from app.api.routers.animated_simulation_routes import router as animated_router
+from app.api.ai_engine.api.websocket.live_alert_socket import router as websocket_router
 
 
 
@@ -73,10 +73,11 @@ async def lifespan(app: FastAPI):
     try:
         manager = getNeo4jManager()
         manager.connect()
-        buildNeo4jGraph()
+        if manager.verifyConnectivity():
+            buildNeo4jGraph()
     except Exception:
         pass
-    asyncio.create_task(startPropagationConsumerAsync())
+    app.state.kafka_consumer_task = asyncio.create_task(startPropagationConsumerAsync())
     yield
     try:
         manager = getNeo4jManager()
@@ -100,6 +101,20 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(animated_router)
+app.include_router(websocket_router)
+
+
+@app.get("/")
+async def root() -> Dict:
+    return {
+        "service": "GARUDA Propagation Engine",
+        "status": "running",
+        "docs": "/docs",
+        "health": "/health",
+        "dashboard_data": "/dashboard-data",
+    }
+
 
 @app.get("/health")
 async def healthCheck() -> Dict:
@@ -107,6 +122,37 @@ async def healthCheck() -> Dict:
         "status": "healthy",
         "service": "garuda-propagation-engine",
         "version": "1.0.0",
+    }
+
+
+@app.get("/dashboard-data")
+async def getDashboardData() -> Dict:
+    graph = app.state.graph
+    serialized = exportGraphToSerializable(graph)
+    try:
+        stats = queryGraphStatistics()
+    except Exception:
+        stats = {}
+
+    try:
+        vendors = queryAllVendors()
+    except Exception:
+        from app.api.propagation.dependency_mapper import getAllNodes
+
+        vendors = [
+            {"name": node, "criticality": 0.0, "risk_score": 0.0, "severity": "NONE"}
+            for node in getAllNodes(graph)
+        ]
+
+    return {
+        "graph": serialized,
+        "statistics": stats,
+        "vendors": vendors,
+        "status": {
+            "api": "healthy",
+            "neo4j": "available" if stats else "fallback-memory",
+            "kafka": "optional",
+        },
     }
 
 
@@ -243,7 +289,35 @@ async def getLatestThreats() -> Dict:
     except Exception:
         infected = []
         critical = []
+    graph = app.state.graph
+    fallback_events = []
+    if not infected:
+        from app.api.propagation.dependency_mapper import getAllNodes
+
+        seed_vendors = getAllNodes(graph)[:5]
+        severity_cycle = ["CRITICAL", "HIGH", "HIGH", "MEDIUM", "LOW"]
+        for index, vendor in enumerate(seed_vendors):
+            severity = severity_cycle[index % len(severity_cycle)]
+            risk_score = {"CRITICAL": 9.2, "HIGH": 7.4, "MEDIUM": 5.2, "LOW": 3.1}[severity]
+            fallback_events.append(
+                {
+                    "event_id": f"fallback-{index + 1}",
+                    "vendor": vendor,
+                    "event_type": "SIMULATED_PROPAGATION",
+                    "severity": severity,
+                    "risk_score": risk_score,
+                    "confidence_score": 0.82,
+                    "propagation_probability": min(0.95, risk_score / 10),
+                    "affected_systems": list(graph.successors(vendor)),
+                    "recommended_mitigations": selectMitigationsForSeverity(severity),
+                    "executive_summary": f"{vendor} is being tracked for possible vendor-risk propagation across downstream dependencies.",
+                    "timestamp": "2026-05-31T00:00:00Z",
+                    "source": "GARUDA in-memory graph",
+                }
+            )
+
     return {
+        "threats": infected or fallback_events,
         "infected_vendors": infected,
         "critical_path_vendors": critical,
         "total_infected": len(infected),
@@ -323,13 +397,7 @@ async def getRankedMitigations(
         "ranked_mitigations": ranked,
     }
 
-app = FastAPI(
-    title="GARUDA Propagation Engine",
-    description="Cyber Risk Propagation and Attack Simulation Engine",
-    version="1.0.0",
-    lifespan=lifespan,
-)
-app.include_router(animated_router)
+
 @app.get("/resilience")
 async def getResilienceReport(
     vendor: str,
@@ -342,9 +410,10 @@ async def getResilienceReport(
     return report
 ### SOUMENS MAIN
 def main():
-    print("Hello from idea!")
+    import uvicorn
+
+    uvicorn.run("app.api.main:app", host="0.0.0.0", port=8000, reload=True)
 
 
 if __name__ == "__main__":
     main()
-

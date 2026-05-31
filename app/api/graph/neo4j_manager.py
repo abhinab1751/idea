@@ -26,6 +26,8 @@ class Neo4jManager:
             self._driver = GraphDatabase.driver(
                 NEO4J_URI,
                 auth=(NEO4J_USERNAME, NEO4J_PASSWORD),
+                connection_timeout=1,
+                max_transaction_retry_time=1,
             )
 
     def disconnect(self) -> None:
@@ -53,6 +55,9 @@ class Neo4jManager:
         query: str,
         parameters: Optional[Dict[str, Any]] = None
         ) -> List[Dict[str, Any]]:
+        if not self.verifyConnectivity():
+            raise ConnectionError("Neo4j is not available")
+
         with self.getSession() as session:
             result = session.run(
                 cast(Any, query),
@@ -69,6 +74,9 @@ class Neo4jManager:
     query: str,
     parameters: Optional[Dict[str, Any]] = None
         ) -> None:
+        if not self.verifyConnectivity():
+            raise ConnectionError("Neo4j is not available")
+
         with self.getSession() as session:
             session.execute_write(
             lambda tx: tx.run(
@@ -278,4 +286,3 @@ def getNeo4jManager() -> Neo4jManager:
     manager = Neo4jManager()
     manager.connect()
     return manager
-
