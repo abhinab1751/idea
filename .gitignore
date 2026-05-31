@@ -9,6 +9,9 @@ dist/
 wheels/
 *.egg-info
 
+# Package manager caches
+.pnpm-store/
+
 # Virtual environments
 .venv
 

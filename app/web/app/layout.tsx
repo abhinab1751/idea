@@ -1,38 +1,17 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
 import "./globals.css";
+import { TooltipProvider } from "@/components/ui/tooltip";
 
 export const metadata: Metadata = {
-  title: "GARUDA — Graph-Aware Autonomous Risk Understanding & Detection Architecture",
-  description:
-    "AI-powered real-time cyber vendor intelligence and propagation simulation platform.",
-  icons: { icon: "/favicon.ico" },
+  title: "Garuda AI — Continuous Vendor Monitoring",
+  description: "Real-time vendor risk command center and mitigation workspace.",
 };
 
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  themeColor: "#ffffff",
-};
-
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="h-full" style={{ colorScheme: "light" }}>
-      {/*
-        Google Fonts are imported via @import in globals.css.
-        Preconnect hints speed up the connection.
-      */}
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-      </head>
-      <body className="h-full overflow-hidden bg-cyber-bg text-cyber-text antialiased">
-        {children}
+    <html lang="en" className="dark antialiased">
+      <body className="min-h-screen flex flex-col bg-background text-foreground">
+        <TooltipProvider>{children}</TooltipProvider>
       </body>
     </html>
   );
